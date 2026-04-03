@@ -1,0 +1,33 @@
+body{
+  font-family: sans-serif;
+  background-color:#687f9c;
+
+}
+h1{
+    text-align:center;
+    color:#940606;
+}
+img{
+    width:220px;
+}
+
+a{
+    background-color:grey;
+    color:white;
+}
+p{
+    font-family:Serif;
+    background-color:#6fb066;
+    color:#c3e8be;
+}
+h2{
+    font-family:Monospace;
+    background-color:#969996;
+    color:#9ac5d9;
+}
+h3{
+    text-align:center;
+    background-color:#95e8f0;
+    color:#fbff82;
+    font-family:Georgia;
+}
